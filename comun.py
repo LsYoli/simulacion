@@ -4,10 +4,11 @@ Modulo comun: parametros de la malla y conversion vector <-> campos.
 Navier-Stokes 2D estacionario, incompresible, grad P = 0, nu = 1.
 Discretizacion por diferencias finitas en malla reducida 50 x 5 (h = 8).
 
-Lo usan los tres avances:
+Lo usan los cuatro avances:
   - avance1.py  (malla, clasificacion de nodos, SOR)
   - avance2.py  (Newton-Raphson con Jacobiano analitico e inversa)
   - avance3.py  (Newton-Raphson resolviendo J H = -F)
+  - avance4.py  (interpolacion de la solucion)
 """
 import numpy as np
 
